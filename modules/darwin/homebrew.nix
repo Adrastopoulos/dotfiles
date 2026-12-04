@@ -4,7 +4,6 @@
     taps = [ "can1357/tap" ];
     brews = [
       "can1357/tap/omp"
-      "colima"
       "docker"
       "docker-buildx"
       "docker-compose"

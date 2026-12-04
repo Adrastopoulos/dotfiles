@@ -9,6 +9,8 @@
     ./stylix.nix
     ./ghostty.nix
     ./zed.nix
+    ./gradle.nix
+    ./colima.nix
   ];
 
   home.stateVersion = "24.11";
