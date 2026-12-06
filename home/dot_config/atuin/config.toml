@@ -1,0 +1,7 @@
+auto_sync = true
+filter_mode = "global"
+inline_height = 20
+keymap_mode = "auto"
+search_mode = "fuzzy"
+show_preview = true
+sync_frequency = "5m"

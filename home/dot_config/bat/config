@@ -1,0 +1,4 @@
+--italic-text=always
+--pager='less -FR'
+--style=numbers,changes,header
+--theme=onedark
