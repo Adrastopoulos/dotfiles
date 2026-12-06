@@ -1,0 +1,72 @@
+[user]
+	name = Gabriel Hall
+	email = gabriel.hall@cox.net
+	signingKey = ~/.ssh/id_ed25519.pub
+
+[alias]
+	amend = commit --amend --no-edit
+	branches = branch -a --sort=-committerdate
+	d = diff
+	ds = diff --staged
+	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+	st = status -s
+	undo = reset HEAD~1 --mixed
+
+[color]
+	ui = auto
+
+[commit]
+	gpgSign = true
+
+[core]
+	autocrlf = input
+
+[delta]
+	line-numbers = true
+	navigate = true
+	side-by-side = true
+
+[diff]
+	algorithm = histogram
+	colorMoved = default
+
+[fetch]
+	prune = true
+
+[gpg]
+	format = ssh
+
+[gpg "ssh"]
+	allowedSignersFile = ~/.ssh/allowed_signers
+
+[init]
+	defaultBranch = main
+
+[interactive]
+	diffFilter = delta --color-only
+
+[merge]
+	conflictStyle = zdiff3
+	log = true
+
+[pager]
+	blame = delta
+	diff = delta
+	log = delta
+	show = delta
+
+[pull]
+	rebase = true
+
+[push]
+	autoSetupRemote = true
+	default = current
+
+[rebase]
+	autoStash = true
+
+[rerere]
+	enabled = true
+
+[tag]
+	gpgSign = true
