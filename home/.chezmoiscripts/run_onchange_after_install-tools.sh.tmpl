@@ -1,0 +1,25 @@
+#!/bin/bash
+
+# aqua.yaml hash: {{ include "dot_config/aquaproj-aqua/aqua.yaml" | sha256sum }}
+# aqua-checksums.json hash: {{ include "dot_config/aquaproj-aqua/aqua-checksums.json" | sha256sum }}
+# onedark.tmTheme hash: {{ include "dot_config/bat/themes/onedark.tmTheme" | sha256sum }}
+set -euo pipefail
+
+config="$HOME/.config/aquaproj-aqua/aqua.yaml"
+completions="$HOME/.local/share/zsh/site-functions"
+
+aqua -c "$config" install
+
+run() {
+  aqua -c "$config" exec -- "$@"
+}
+
+mkdir -p "$completions"
+run atuin gen-completions --shell zsh >"$completions/_atuin"
+run bat --completion zsh >"$completions/_bat"
+run delta --generate-completion zsh >"$completions/_delta"
+run fd --gen-completions zsh >"$completions/_fd"
+run rg --generate complete-zsh >"$completions/_rg"
+run starship completions zsh >"$completions/_starship"
+
+run bat cache --build

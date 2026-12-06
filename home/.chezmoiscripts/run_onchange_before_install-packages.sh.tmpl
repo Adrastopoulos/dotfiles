@@ -1,0 +1,6 @@
+{{- if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+
+brew bundle --no-upgrade --file=/dev/stdin <<'BREWFILE'
+{{ include "dot_config/homebrew/Brewfile" }}BREWFILE
+{{ end -}}

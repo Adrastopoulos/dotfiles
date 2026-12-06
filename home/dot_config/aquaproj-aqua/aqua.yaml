@@ -1,0 +1,24 @@
+checksum:
+  enabled: true
+  require_checksum: true
+  supported_envs:
+    - darwin/arm64
+registries:
+  - type: standard
+    ref: v4.596.0
+packages:
+  - name: ajeetdsouza/zoxide@v0.11.0
+  - name: atuinsh/atuin@v18.26.0
+  - name: BurntSushi/ripgrep@16.0.0
+  - name: dandavison/delta@0.23.0
+  - name: direnv/direnv@v2.38.2
+  - name: golang/go@go1.27.4
+  - name: jqlang/jq@jq-1.8.2
+  - name: junegunn/fzf@v0.75.0
+  - name: nodejs/node
+    version: v22.23.5
+  - name: oven-sh/bun@bun-v1.4.5
+  - name: pnpm/pnpm@v12.27.0
+  - name: sharkdp/bat@v0.27.0
+  - name: sharkdp/fd@v10.5.2
+  - name: starship/starship@v1.27.0

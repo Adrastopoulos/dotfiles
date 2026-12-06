@@ -1,0 +1,79 @@
+{
+  "checksums": [
+    {
+      "id": "github_release/github.com/BurntSushi/ripgrep/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "5A145656D5067144001BFCE6648767FD3254599AA736F1FFDB7FB907760B8CA1",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/ajeetdsouza/zoxide/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "9839424D03DD917B1042F5A2382D23F8681D190542A3983C81A653265DB3B1A8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/atuinsh/atuin/v18.26.0/atuin-aarch64-apple-darwin.tar.gz",
+      "checksum": "D339516ED61EA550B0BFD3C5376F54D1B33A76AADAA3AFB8485720B9ABDD1C97",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "59D7C09BF77D0E7C16DE6A763401192A0FB21D72F76D037CAA75493FBBFA751E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/direnv/direnv/v2.38.2/direnv.darwin-arm64",
+      "checksum": "30443C413E74614A53DEB90234E9C97661B1041A0F4ACA601CEB482A578AE8B6",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/jqlang/jq/jq-1.8.2/jq-macos-arm64",
+      "checksum": "2D75340BA57A4B4B4C8708A21C2DC8E958A48AAA8BBA13B27F77F6E4C0ECA07E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz",
+      "checksum": "1E76698EB481436E42119BEA6AA6E2BD9552FF090789D769C286E3C3A4E0DED6",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oven-sh/bun/bun-v1.4.5/bun-darwin-aarch64.zip",
+      "checksum": "B5D6BC2E13CAF14E57C89661E89EFD073FF16165B41BFE43882616410609CD10",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/pnpm/pnpm/v12.27.0/pnpm-darwin-arm64.tar.gz",
+      "checksum": "431F2F78498F9635CEE40570BD96D068E6AF65A6C4D04CDD138C7AC9AD6B3152",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/sharkdp/bat/v0.27.0/bat-v0.27.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "3BD50D70E1A2C52C57B4FFAAEE3113595EC970604BF1B4E2E0992E3E1752C23B",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/sharkdp/fd/v10.5.2/fd-v10.5.2-aarch64-apple-darwin.tar.gz",
+      "checksum": "81BF98A16D3D7230E4A9123FCEDE243D71EA31A577113476ED43F1CDF4773162",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-apple-darwin.tar.gz",
+      "checksum": "5362DA8CB2928F98F3CE0FFDA697CF0F8DE70081DB000DAE316D6D3A404F6CF0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/golang.org/dl/go1.27.4.darwin-arm64.tar.gz",
+      "checksum": "91A44A2B8A716600AD94A4F143E156116620DB8828086A6E3602291BE9BD0BB4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz",
+      "checksum": "E7131995759B61A0170B646010D2AD35A5D37B4CB0D471F3E8317EAC6F742F3D",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.596.0/registry.yaml",
+      "checksum": "6BA12426C6B8A03CDF60963E23BD6782DC660B68DDF4CCCC072B3F973D0DC4B3",
+      "algorithm": "sha256"
+    }
+  ]
+}
