@@ -1,0 +1,53 @@
+{
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "cli_default_open_behavior": "existing_window",
+  "agent": {
+    "tool_permissions": {
+      "default": "allow"
+    }
+  },
+  "agent_servers": {
+    "Oh My Pi": {
+      "args": [
+        "acp"
+      ],
+      "command": "/opt/homebrew/bin/omp",
+      "type": "custom"
+    }
+  },
+  "auto_install_extensions": {
+    "dockerfile": true,
+    "nix": true,
+    "terraform": true
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_size": 16.0,
+  "git": {
+    "worktree_directory": "../../Worktrees"
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Gruvbox Dark"
+  },
+  "ui_font_family": "DejaVu Sans",
+  "ui_font_size": 16.0,
+  "terminal": {
+    "env": {
+      "PI_FORCE_IMAGE_PROTOCOL": "off"
+    },
+    "max_scroll_history_lines": 3000
+  },
+  "lsp": {
+    "kotlin-lsp": {
+      "binary": {
+        "path": "/Users/gabrielhall/.local/share/kotlin-lsp/263.7084.0/kotlin-server-263.7084.0/kotlin-lsp.sh",
+        "arguments": ["--stdio"]
+      }
+    }
+  }
+}
