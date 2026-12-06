@@ -1,0 +1,68 @@
+providers:
+  ollama:
+    baseUrl: http://127.0.0.1:11434/v1
+    api: openai-responses
+    auth: none
+    discovery:
+      type: ollama
+    modelOverrides:
+      qwen-heretic:
+        name: Qwen3.8-27B Heretic (Ollama)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 131072
+        maxTokens: 16384
+      qwen-heretic:latest:
+        name: Qwen3.8-27B Heretic (Ollama)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 131072
+        maxTokens: 16384
+  mtplx:
+    baseUrl: http://127.0.0.1:8000/v1
+    api: openai-completions
+    auth: none
+    discovery:
+      type: openai-models-list
+    models:
+      - id: qwen-speed
+        name: Qwen3.8-27B Optimized Speed (MTPLX)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 131072
+        maxTokens: 16384
+        tokenizer: qwen3
+        compat:
+          thinkingFormat: qwen-chat-template
+          qwenTemplateReasoningEffort: true
+      - id: qwen-heretic
+        name: Qwen3.8-27B Heretic (MTPLX AR)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 32768
+        maxTokens: 8192
+        tokenizer: qwen3
+        compat:
+          thinkingFormat: qwen-chat-template
+          qwenTemplateReasoningEffort: true
+    modelOverrides:
+      qwen-speed:
+        name: Qwen3.8-27B Optimized Speed (MTPLX)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 131072
+        maxTokens: 16384
+        tokenizer: qwen3
+        compat:
+          thinkingFormat: qwen-chat-template
+          qwenTemplateReasoningEffort: true
+      qwen-heretic:
+        name: Qwen3.8-27B Heretic (MTPLX AR)
+        supportsTools: true
+        reasoning: true
+        contextWindow: 32768
+        maxTokens: 8192
+        tokenizer: qwen3
+        compat:
+          thinkingFormat: qwen-chat-template
+          qwenTemplateReasoningEffort: true
