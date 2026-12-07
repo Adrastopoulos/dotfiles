@@ -45,7 +45,7 @@
   "lsp": {
     "kotlin-lsp": {
       "binary": {
-        "path": "/Users/gabrielhall/.local/share/kotlin-lsp/263.7084.0/kotlin-server-263.7084.0/kotlin-lsp.sh",
+        "path": "/opt/homebrew/bin/kotlin-lsp",
         "arguments": ["--stdio"]
       }
     }
